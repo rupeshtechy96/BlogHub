@@ -1,16 +1,74 @@
-# React + Vite
+# 📝 BlogHub
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Website Link --> https://blog-hub-alpha-plum.vercel.app/
 
-Currently, two official plugins are available:
+BlogHub is a modern and simple blogging web application where users can create, edit, and read blog posts with images. The project demonstrates core frontend development concepts such as component-based architecture, state management, and responsive UI design.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
+## Features
+- Create and publish blog posts
+- Edit and update existing posts
+- Upload images with blog posts
+- Blog preview with snippets
+- Local storage based data persistence
+- Responsive and modern UI
+----
+## ScreenShots
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<img width="850" height="450" alt="image" src="https://github.com/user-attachments/assets/61238ec3-08ab-422c-93a6-a4cd4146b9e8" />
 
-## Expanding the ESLint configuration
+------
+## Tech Stack
+- React
+- Vite
+- JavaScript
+- Tailwind CSS
+- Context API
+- Local Storage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Project Structure
+```bash
+src
+│
+├── components
+│   ├── BlogCard.jsx
+│   ├── Header.jsx
+│   ├── InputField.jsx
+│   └── PostModal.jsx
+│
+├── context
+│   └── BlogContext.jsx
+│
+├── pages
+│   ├── BlogCreation.jsx
+│   └── MainBlog.jsx
+│
+├── App.jsx
+└── main.jsx
+```
+----
+## Installation
+- Clone the repository and install dependencies.
+
+```bash
+git clone https://github.com/your-username/bloghub.git
+cd bloghub
+npm install
+npm run dev
+```
+---
+## Purpose of the Project
+
+The goal of this project is to demonstrate how a blogging platform can be built using React with a clean UI and simple data persistence using local storage.
+
+---
+## Deployment
+
+The project is deployed on Vercel for fast and reliable hosting.
+
+---
+👨‍💻 Author
+- Developed by Patelji
+
+
